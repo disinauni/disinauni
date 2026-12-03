@@ -3,15 +3,15 @@ export type Lang = 'id' | 'en'
 export const dictionary = {
   id: {
     meta: {
-      title: 'disinauni — Portal Belajar Coding',
+      title: 'disinauni — Portal Belajar Coding & Matematika',
       description:
-        'Di manapun kita berada, harus selalu belajar agar bisa menikmati proses kehidupan dengan bijak. Portal belajar coding gratis & interaktif untuk siswa Indonesia — C++, Python, SQL, Go, dan Rust.',
+        'Di manapun kita berada, harus selalu belajar agar bisa menikmati proses kehidupan dengan bijak. Portal belajar coding & matematika gratis & interaktif — C++, Python, SQL, Go, Rust, dan Matematika.',
     },
     hero: {
       tagline: 'Di manapun kita berada, harus selalu belajar agar bisa menikmati proses kehidupan dengan bijak.',
       description:
-        'Portal belajar coding gratis & interaktif untuk siswa SMP & SMA Indonesia — tanpa akun, tanpa iklan, langsung bisa dicoba di browser.',
-      ctaProjects: 'Lihat 5 Proyek',
+        'Portal belajar coding & matematika gratis & interaktif untuk pelajar Indonesia — tanpa akun, tanpa iklan, langsung bisa dicoba di browser.',
+      ctaProjects: 'Lihat 6 Proyek',
       ctaGithub: 'GitHub Organisasi',
     },
     philosophy: {
@@ -25,7 +25,7 @@ export const dictionary = {
     projects: {
       title: 'Proyek Kami',
       subtitle:
-        'Lima situs belajar pemrograman, satu arsitektur — kurikulumnya dirancang mengikuti idiom asli tiap bahasa, bukan sekadar terjemahan urutan materi.',
+        'Enam situs belajar, satu arsitektur — kurikulum pemrograman mengikuti idiom asli tiap bahasa, kurikulum matematika mengikuti graf prasyarat konsep, bukan sekadar terjemahan urutan materi.',
       cta: 'Mulai belajar',
     },
     footer: {
@@ -34,15 +34,15 @@ export const dictionary = {
   },
   en: {
     meta: {
-      title: 'disinauni — Coding Learning Portal',
+      title: 'disinauni — Coding & Math Learning Portal',
       description:
-        'Wherever we are, we must keep learning to enjoy the process of life wisely. A free, interactive coding portal for Indonesian students — C++, Python, SQL, Go, and Rust.',
+        'Wherever we are, we must keep learning to enjoy the process of life wisely. A free, interactive coding & math portal — C++, Python, SQL, Go, Rust, and Mathematics.',
     },
     hero: {
       tagline: 'Wherever we are, we must keep learning to enjoy the process of life wisely.',
       description:
-        'A free, interactive coding portal for Indonesian middle & high school students — no account, no ads, runs straight in your browser.',
-      ctaProjects: 'See Our 5 Projects',
+        'A free, interactive coding & math portal for Indonesian learners — no account, no ads, runs straight in your browser.',
+      ctaProjects: 'See Our 6 Projects',
       ctaGithub: 'GitHub Organization',
     },
     philosophy: {
@@ -56,7 +56,7 @@ export const dictionary = {
     projects: {
       title: 'Our Projects',
       subtitle:
-        'Five programming learning sites, one architecture — each curriculum follows the real idioms of its language, not just a translated copy of another one.',
+        'Six learning sites, one architecture — the programming curricula follow the real idioms of each language, the math curriculum follows a graph of concept prerequisites, never just a translated copy of another one.',
       cta: 'Start learning',
     },
     footer: {

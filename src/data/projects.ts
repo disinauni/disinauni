@@ -80,4 +80,17 @@ export const projects: Project[] = [
     iconSrc: '/icons/belajar-rust.svg',
     accentColor: '#B8391C',
   },
+  {
+    slug: 'belajar-matematika',
+    name: 'Belajar Matematika',
+    language: 'Math',
+    description: {
+      id: 'Mencacah dari nol prasyarat lewat peraga interaktif, terbuka tanpa syarat usia.',
+      en: 'Counting from zero prerequisites through interactive models, open to every age.',
+    },
+    url: 'https://belajar-matematika.disinauni.my.id',
+    repoUrl: 'https://github.com/disinauni/belajar-matematika',
+    iconSrc: '/icons/belajar-matematika.svg',
+    accentColor: '#6D28D9',
+  },
 ]

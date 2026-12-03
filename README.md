@@ -17,16 +17,16 @@ Landing page & portal untuk organisasi **disinauni** — pintu masuk ke seluruh 
 Situs ini sengaja dibuat sederhana dulu (satu halaman statis) — bukan portal academy penuh — tapi disusun supaya **siap diperluas** tanpa migrasi besar nanti:
 
 - Adapter `@astrojs/vercel` sudah terpasang dari awal, jadi menambah route API/SSR (mis. `/api/*`, `/dashboard`) tinggal tambah file di `src/pages/`, tidak perlu ganti adapter.
-- Daftar 5 proyek disimpan di satu sumber (`src/data/projects.ts`), bukan hardcode di halaman — kalau nanti ada halaman lain yang perlu menampilkan daftar proyek yang sama (mis. `/proyek`, admin panel), tinggal import ulang.
+- Daftar 6 proyek disimpan di satu sumber (`src/data/projects.ts`), bukan hardcode di halaman — kalau nanti ada halaman lain yang perlu menampilkan daftar proyek yang sama (mis. `/proyek`, admin panel), tinggal import ulang.
 - `ProjectCard.astro` dipisah jadi komponen sendiri supaya gampang dipakai ulang di halaman lain.
 
-### Kalau nanti benar-benar mau jadi "portal academy" (satu akun, progress lintas 5 situs)
+### Kalau nanti benar-benar mau jadi "portal academy" (satu akun, progress lintas 6 situs)
 
-Ini **bukan** cuma soal framework — kelima situs `belajar-*` saat ini menyimpan progress belajar di `localStorage` per-domain (origin-scoped), jadi `belajar-rust.disinauni.my.id` tidak bisa "melihat" progress dari `belajar-python.disinauni.my.id`. Untuk portal terpadu beneran, dibutuhkan tambahan:
+Ini **bukan** cuma soal framework — keenam situs `belajar-*` saat ini menyimpan progress belajar di `localStorage` per-domain (origin-scoped), jadi `belajar-rust.disinauni.my.id` tidak bisa "melihat" progress dari `belajar-python.disinauni.my.id`. Untuk portal terpadu beneran, dibutuhkan tambahan:
 
 1. Backend/database bersama (mis. Postgres via Vercel/Supabase) untuk akun & progress
 2. Sistem autentikasi terpusat
-3. Kelima situs `belajar-*` diubah supaya sync progress ke backend itu (bukan cuma localStorage)
+3. Keenam situs `belajar-*` diubah supaya sync progress ke backend itu (bukan cuma localStorage)
 
 Itu proyek arsitektur tersendiri, baru relevan dikerjakan kalau memang mau dieksekusi ke arah sana.
 
@@ -84,7 +84,7 @@ disinauni/
 │   ├── components/
 │   │   └── ProjectCard.astro
 │   ├── data/
-│   │   └── projects.ts        # Sumber tunggal daftar 5 proyek
+│   │   └── projects.ts        # Sumber tunggal daftar 6 proyek
 │   ├── layouts/
 │   │   └── BaseLayout.astro
 │   ├── pages/
