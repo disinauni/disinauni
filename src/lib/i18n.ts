@@ -25,8 +25,18 @@ export const dictionary = {
     projects: {
       title: 'Proyek Kami',
       subtitle:
-        'Enam situs belajar, satu arsitektur — kurikulum pemrograman mengikuti idiom asli tiap bahasa, kurikulum matematika mengikuti graf prasyarat konsep, bukan sekadar terjemahan urutan materi.',
+        'Enam situs belajar dengan satu arsitektur yang sama. Kurikulum tiap situs dirancang sendiri, bukan terjemahan urutan materi dari situs lain.',
       cta: 'Mulai belajar',
+      groups: {
+        coding: {
+          title: 'Pemrograman',
+          desc: 'Lima bahasa, masing-masing dengan kurikulum yang mengikuti idiom bahasanya sendiri. Kodenya langsung dijalankan dari browser.',
+        },
+        math: {
+          title: 'Matematika',
+          desc: 'Konsep disusun mengikuti graf prasyarat dan dipelajari lewat peraga interaktif, bukan hafalan rumus. Terbuka tanpa syarat usia.',
+        },
+      },
     },
     footer: {
       credit: 'Dibuat dengan ❤️ untuk pelajar Indonesia',
@@ -56,8 +66,18 @@ export const dictionary = {
     projects: {
       title: 'Our Projects',
       subtitle:
-        'Six learning sites, one architecture — the programming curricula follow the real idioms of each language, the math curriculum follows a graph of concept prerequisites, never just a translated copy of another one.',
+        'Six learning sites built on one shared architecture. Each curriculum is designed on its own, never a translated copy of another site’s order.',
       cta: 'Start learning',
+      groups: {
+        coding: {
+          title: 'Programming',
+          desc: 'Five languages, each with a curriculum that follows the idioms of that language. Your code runs straight from the browser.',
+        },
+        math: {
+          title: 'Mathematics',
+          desc: 'Concepts are ordered by a graph of prerequisites and learned through interactive models, not memorised formulas. Open to every age.',
+        },
+      },
     },
     footer: {
       credit: 'Made with ❤️ for Indonesian learners',

@@ -1,9 +1,13 @@
 import type { Lang } from '@/lib/i18n'
 
+export type ProjectGroup = 'coding' | 'math'
+
 export interface Project {
   slug: string
   name: string
-  language: string
+  group: ProjectGroup
+  /** Label kecil di bawah nama: bahasa pemrograman, atau topik matematika yang sudah tersedia. */
+  language: string | Record<Lang, string>
   description: Record<Lang, string>
   url: string
   repoUrl: string
@@ -18,6 +22,7 @@ export const projects: Project[] = [
   {
     slug: 'belajar-cpp',
     name: 'Belajar C++',
+    group: 'coding',
     language: 'C++',
     description: {
       id: 'Dasar pemrograman & sistem lewat C++ modern, tanpa Turbo C++ jadul.',
@@ -31,6 +36,7 @@ export const projects: Project[] = [
   {
     slug: 'belajar-python',
     name: 'Belajar Python',
+    group: 'coding',
     language: 'Python',
     description: {
       id: 'Bahasa paling ramah pemula, dari sintaks dasar sampai OOP.',
@@ -44,6 +50,7 @@ export const projects: Project[] = [
   {
     slug: 'belajar-sql',
     name: 'Belajar SQL',
+    group: 'coding',
     language: 'SQL',
     description: {
       id: 'Query database dari nol, 100% jalan di browser lewat SQLite/WASM.',
@@ -57,6 +64,7 @@ export const projects: Project[] = [
   {
     slug: 'belajar-golang',
     name: 'Belajar Golang',
+    group: 'coding',
     language: 'Go',
     description: {
       id: 'Bahasa di balik Docker & Kubernetes — goroutine, channel, dan lainnya.',
@@ -70,6 +78,7 @@ export const projects: Project[] = [
   {
     slug: 'belajar-rust',
     name: 'Belajar Rust',
+    group: 'coding',
     language: 'Rust',
     description: {
       id: 'Ownership, borrowing, dan keamanan memori tanpa garbage collector.',
@@ -83,7 +92,8 @@ export const projects: Project[] = [
   {
     slug: 'belajar-matematika',
     name: 'Belajar Matematika',
-    language: 'Math',
+    group: 'math',
+    language: { id: 'Kombinatorika', en: 'Combinatorics' },
     description: {
       id: 'Mencacah dari nol prasyarat lewat peraga interaktif, terbuka tanpa syarat usia.',
       en: 'Counting from zero prerequisites through interactive models, open to every age.',

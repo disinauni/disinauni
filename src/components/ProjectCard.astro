@@ -19,9 +19,9 @@ const { project, lang, ctaLabel } = Astro.props
   <div class="flex items-center gap-4">
     <img src={project.iconSrc} alt="" width="40" height="40" class="rounded-xl shrink-0" />
     <div>
-      <h3 class="font-bold text-lg text-slate-900 dark:text-white">{project.name}</h3>
+      <h4 class="font-bold text-lg text-slate-900 dark:text-white">{project.name}</h4>
       <span class="text-xs font-semibold uppercase tracking-wide" style={`color: ${project.accentColor}`}>
-        {project.language}
+        {typeof project.language === 'string' ? project.language : project.language[lang]}
       </span>
     </div>
   </div>

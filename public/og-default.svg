@@ -35,40 +35,54 @@
   <ellipse cx="1050" cy="150" rx="320" ry="220" fill="url(#glow)"/>
   <ellipse cx="150" cy="520" rx="240" ry="160" fill="url(#glow)"/>
 
-  <!-- Right panel: family of 5 languages -->
-  <rect x="660" y="120" width="480" height="340" rx="12" fill="#1e293b" opacity="0.9"/>
+  <!-- Right panel: two kinds of sites, programming and mathematics -->
+  <rect x="660" y="110" width="480" height="370" rx="12" fill="#1e293b" opacity="0.9"/>
 
-  <text x="690" y="172" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="24" fill="white">5 Bahasa Pemrograman</text>
-  <text x="690" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#94a3b8">Satu portal, kurikulum berbeda-beda</text>
+  <text x="690" y="152" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" fill="white">Pemrograman</text>
+  <text x="690" y="178" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">5 bahasa, kurikulum mengikuti idiom tiap bahasa</text>
 
-  <!-- language badges -->
   <g>
-    <rect x="681" y="252" width="70" height="70" rx="14" fill="#1E3A9E"/>
-    <text x="716" y="294" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="white" text-anchor="middle">C++</text>
-    <text x="716" y="342" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">C++</text>
+    <rect x="692" y="206" width="56" height="56" rx="12" fill="#1E3A9E"/>
+    <text x="720" y="240" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="16" fill="white" text-anchor="middle">C++</text>
+    <text x="720" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">C++</text>
   </g>
   <g>
-    <rect x="773" y="252" width="70" height="70" rx="14" fill="#1F4E8C"/>
-    <text x="808" y="294" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="white" text-anchor="middle">Py</text>
-    <text x="808" y="342" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Python</text>
+    <rect x="780" y="206" width="56" height="56" rx="12" fill="#1F4E8C"/>
+    <text x="808" y="240" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="16" fill="white" text-anchor="middle">Py</text>
+    <text x="808" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">Python</text>
   </g>
   <g>
-    <rect x="865" y="252" width="70" height="70" rx="14" fill="#1D4ED8"/>
-    <text x="900" y="294" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="white" text-anchor="middle">SQL</text>
-    <text x="900" y="342" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">SQL</text>
+    <rect x="868" y="206" width="56" height="56" rx="12" fill="#1D4ED8"/>
+    <text x="896" y="240" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14" fill="white" text-anchor="middle">SQL</text>
+    <text x="896" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">SQL</text>
   </g>
   <g>
-    <rect x="957" y="252" width="70" height="70" rx="14" fill="#0891B2"/>
-    <text x="992" y="294" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="white" text-anchor="middle">Go</text>
-    <text x="992" y="342" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Golang</text>
+    <rect x="956" y="206" width="56" height="56" rx="12" fill="#0891B2"/>
+    <text x="984" y="240" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="16" fill="white" text-anchor="middle">Go</text>
+    <text x="984" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">Golang</text>
   </g>
   <g>
-    <rect x="1049" y="252" width="70" height="70" rx="14" fill="#B8391C"/>
-    <text x="1084" y="294" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="white" text-anchor="middle">Rs</text>
-    <text x="1084" y="342" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Rust</text>
+    <rect x="1044" y="206" width="56" height="56" rx="12" fill="#B8391C"/>
+    <text x="1072" y="240" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="16" fill="white" text-anchor="middle">Rs</text>
+    <text x="1072" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">Rust</text>
   </g>
 
-  <text x="690" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">+ bahasa lain menyusul</text>
+  <line x1="690" y1="310" x2="1110" y2="310" stroke="#334155" stroke-width="1"/>
+
+  <text x="690" y="350" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" fill="white">Matematika</text>
+  <text x="690" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">Peraga interaktif, terbuka tanpa syarat usia</text>
+
+  <!-- belajar-matematika icon: tree of choices (one root, three leaves) -->
+  <g transform="translate(692,398) scale(1.75)">
+    <rect width="32" height="32" rx="7" fill="#6D28D9"/>
+    <path d="M9 16 L22 8 M9 16 L22 16 M9 16 L22 24" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="8" cy="16" r="3" fill="white"/>
+    <circle cx="23" cy="8" r="2.6" fill="#fbbf24"/>
+    <circle cx="23" cy="16" r="2.6" fill="#fbbf24"/>
+    <circle cx="23" cy="24" r="2.6" fill="#fbbf24"/>
+  </g>
+  <text x="764" y="422" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="17" fill="white">Kombinatorika</text>
+  <text x="764" y="445" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#94a3b8">Mencacah, mulai dari nol prasyarat</text>
 
   <!-- Left side: branding -->
   <!-- Logo / icon (monogram D) -->
@@ -84,15 +98,15 @@
   <text x="80" y="320" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="64" fill="white">disinauni</text>
 
   <!-- Tagline -->
-  <text x="80" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#94a3b8">Portal belajar coding gratis &amp; interaktif</text>
-  <text x="80" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#64748b">untuk siswa Indonesia</text>
+  <text x="80" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#94a3b8">Portal belajar coding &amp; matematika</text>
+  <text x="80" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#64748b">gratis &amp; interaktif, untuk pelajar Indonesia</text>
 
   <!-- Feature pills -->
   <rect x="80" y="440" width="120" height="32" rx="16" fill="#312e6a" stroke="#4f46e5" stroke-width="1"/>
   <text x="140" y="461" font-family="system-ui, sans-serif" font-size="14" fill="#a5b4fc" text-anchor="middle">✓ Gratis</text>
 
   <rect x="212" y="440" width="132" height="32" rx="16" fill="#312e6a" stroke="#4f46e5" stroke-width="1"/>
-  <text x="278" y="461" font-family="system-ui, sans-serif" font-size="14" fill="#a5b4fc" text-anchor="middle">✓ 5 Bahasa</text>
+  <text x="278" y="461" font-family="system-ui, sans-serif" font-size="14" fill="#a5b4fc" text-anchor="middle">✓ 6 Situs</text>
 
   <rect x="356" y="440" width="148" height="32" rx="16" fill="#312e6a" stroke="#4f46e5" stroke-width="1"/>
   <text x="430" y="461" font-family="system-ui, sans-serif" font-size="14" fill="#a5b4fc" text-anchor="middle">✓ Interaktif</text>

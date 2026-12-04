@@ -3,7 +3,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro'
 import ProjectCard from '@/components/ProjectCard.astro'
 import ThemeToggle from '@/components/ThemeToggle.astro'
 import LanguageToggle from '@/components/LanguageToggle.astro'
-import { projects } from '@/data/projects'
+import { projects, type ProjectGroup } from '@/data/projects'
 import { t, type Lang } from '@/lib/i18n'
 
 export function getStaticPaths() {
@@ -12,6 +12,7 @@ export function getStaticPaths() {
 
 const lang = Astro.params.lang as Lang
 const s = t(lang)
+const groups: ProjectGroup[] = ['coding', 'math']
 ---
 
 <BaseLayout lang={lang} title={s.meta.title} description={s.meta.description}>
@@ -102,9 +103,21 @@ const s = t(lang)
         {s.projects.subtitle}
       </p>
 
-      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {projects.map((project) => <ProjectCard project={project} lang={lang} ctaLabel={s.projects.cta} />)}
-      </div>
+      {
+        groups.map((group) => (
+          <div class="mt-12">
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">{s.projects.groups[group].title}</h3>
+            <p class="mt-1 text-sm text-slate-600 dark:text-slate-400 max-w-3xl">{s.projects.groups[group].desc}</p>
+            <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {projects
+                .filter((project) => project.group === group)
+                .map((project) => (
+                  <ProjectCard project={project} lang={lang} ctaLabel={s.projects.cta} />
+                ))}
+            </div>
+          </div>
+        ))
+      }
     </section>
 
     <!-- Footer -->

@@ -12,7 +12,7 @@
 
 ## Tentang Project
 
-Landing page & portal untuk organisasi **disinauni** — pintu masuk ke seluruh keluarga situs [belajar-cpp](https://github.com/disinauni/belajar-cpp), [belajar-python](https://github.com/disinauni/belajar-python), [belajar-sql](https://github.com/disinauni/belajar-sql), [belajar-golang](https://github.com/disinauni/belajar-golang), dan [belajar-rust](https://github.com/disinauni/belajar-rust).
+Landing page & portal untuk organisasi **disinauni** — pintu masuk ke seluruh keluarga situs [belajar-cpp](https://github.com/disinauni/belajar-cpp), [belajar-python](https://github.com/disinauni/belajar-python), [belajar-sql](https://github.com/disinauni/belajar-sql), [belajar-golang](https://github.com/disinauni/belajar-golang), [belajar-rust](https://github.com/disinauni/belajar-rust), dan [belajar-matematika](https://github.com/disinauni/belajar-matematika). Lima situs pertama mengajarkan pemrograman; belajar-matematika mengajarkan matematika lewat peraga interaktif, terbuka tanpa syarat usia. Di halaman, keduanya ditampilkan sebagai dua kelompok terpisah.
 
 Situs ini sengaja dibuat sederhana dulu (satu halaman statis) — bukan portal academy penuh — tapi disusun supaya **siap diperluas** tanpa migrasi besar nanti:
 
